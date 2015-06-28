@@ -1,6 +1,6 @@
 ## Storing/Displaying
 
-You might want to, be asked to, or told to store Human names for a piece of software. There are three things you should know before storing Human names:
+You might want to, be asked to, or told to store or display Human names for a piece of software. There are four things you should know before storing or displaying Human names:
 
   1. [**Names aren't simple**, but your field type can be simple](http://www.w3.org/International/questions/qa-personal-names), just use an open ended UTF-8 string.
   2. Don't ask for legal name unless you legally required.
