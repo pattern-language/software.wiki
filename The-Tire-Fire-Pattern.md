@@ -10,4 +10,4 @@ How do we as software engineers secure the long term employment available to tho
 
 The Tire Fire Pattern is a lot like the [Big Ball of Mud](http://c2.com/cgi/wiki?BigBallOfMud), but the mud is also on fire
 
-* DO NOT intentionally set hard drives on fire.
+\* DO NOT intentionally set hard drives on fire.
