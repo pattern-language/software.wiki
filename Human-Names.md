@@ -1,0 +1,8 @@
+## Storing/Displaying
+
+You might want to, be asked to, or told to store Human names for a piece of software. There are three things you should know before storing Human names:
+
+  1. [**Names aren't simple**, but your field type can be simple](http://www.w3.org/International/questions/qa-personal-names), just use an open ended UTF-8 string.
+  2. Don't ask for legal name unless you legally required.
+  3. If you're going to reference a Human name for non-legal purposes (like emails or greetings), use a **preferred name** field instead.
+  4. If you're going to show OTHER people a Human name and they don't have access to their legal or preferred name (user forms, profile pages), use a **display name**.
