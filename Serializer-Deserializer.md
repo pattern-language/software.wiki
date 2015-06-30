@@ -1,6 +1,6 @@
 Often times in a program there is a persistence engine that stores information. The format of the data the program takes as input may not be the same as the program's output.
 
-> *Example*: A server might take a structured query language as input, and return JSON as output
+> *Example*: A server might take a structured query language as input, and return JSON as output.
 
 > *Example*: Casper has a web application. Casper wants to allow the users to access the application from an iPhone so Casper builds an HTTP API. Then Casper writes code so that the iPhone communicates with the application for information. While Casper stores the information as a YAML [flat file](/flat-file) Casper wants the over-the-wire communication to be JSON, since the iPhone has a native JSON parser.
 
